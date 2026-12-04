@@ -86,3 +86,66 @@ footer {
 footer a {
   color: white;
 }
+
+.theme-toggle {
+  position: fixed;
+  left: 12px;
+  top: 12px;
+  z-index: 1000;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 2px solid white;
+  border-radius: 50%;
+  background-color: darkgreen;
+  color: white;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.theme-toggle:hover {
+  background-color: orange;
+}
+
+body.dark-theme {
+  background-color: #111;
+  color: #e6e6e6;
+}
+
+body.dark-theme header,
+body.dark-theme footer,
+body.dark-theme th {
+  background-color: #171717;
+}
+
+body.dark-theme nav,
+body.dark-theme table {
+  background-color: #242424;
+}
+
+body.dark-theme nav a,
+body.dark-theme h2 {
+  color: #a8d8a8;
+}
+
+body.dark-theme th,
+body.dark-theme td {
+  border-color: #555;
+}
+
+body.dark-theme td {
+  background-color: #242424;
+}
+
+body.dark-theme .theme-toggle {
+  background-color: #3a3a3a;
+  border-color: #ddd;
+}
+body.dark-theme .theme-toggle:hover {
+  background-color: rgb(195, 209, 6);
+}
+body.dark-theme nav a:hover {
+  color: rgb(109, 138, 4);
+}
